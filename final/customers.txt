@@ -1,0 +1,40 @@
+Mary
+Smith
+1002
+55 Orange Ave
+Queens
+NY
+11368
+555-2222
+Adam
+Khan
+1003
+77 Banana Road
+Brooklyn
+NY
+11203
+555-3333
+John
+Doe
+1001
+12 Apple St
+New York
+NY
+10001
+555-1111
+syed
+hannan
+1004
+758 60 str
+brooklyn
+ny
+11220
+9179573067
+ali
+jaml
+1005
+759 60 th
+brooklyn 
+ny
+10303
+04044004
